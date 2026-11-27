@@ -9,7 +9,7 @@
   - Степень бакалавра: Техническая физика, Кафедра ракетных двигателей, КНИТУ-КАИ им. А.Н.Туполева.  
   - Степень магистра: Теплоэнергетика и теплотехника, Кафедра ТиЭМ, КНИТУ-КАИ им. А.Н.Туполева.
   - Степень магистра: Chemical and Energy Engineering, Faculty of Process and Systems Engineering, Otto von Guericke University Magdeburg.
-  - Сертификат профессионального развития ШИФТ по направлению "Backend-разработчик на Python"
+  - Сертификат профессионального развития ШИФТ по направлению "Backend-разработчик на Python".
 - Мой стек:
   - Python, Django, Flask, FastApi;
   - PostgreSQL, MySQL, SQLAlchemy, Alembic;
